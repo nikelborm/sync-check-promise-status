@@ -24,7 +24,7 @@
     "@total-typescript/ts-reset": "^0.6.1",
     "@types/node": "^26.0.0",
     "@vitest/coverage-v8": "^5.0.1",
-    "jsr": "^0.14.1",
+    "jsr": "^0.16.1",
     "prettier": "^3.5.3",
     "rimraf": "^6.0.1",
     "ts-patch": "^4.0.1",
